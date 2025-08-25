@@ -16,6 +16,6 @@ setInterval(() => {
     const now = new Date()
 
     const p = document.querySelector('p')
-    p.textContent = now.getHours()
+    p.textContent = now.getMinutes()
 
 }, 1000)
